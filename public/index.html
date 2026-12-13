@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -5,7 +6,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Muruga Digitals Registration</title>
+    <title>Muruga Digitals - Login</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
@@ -16,24 +17,73 @@
 
         <h2>Muruga Digitals</h2>
 
-        <h3>Create Account</h3>
+        <!-- LOGIN FORM -->
 
-        <form id="registerForm">
+        <form id="loginForm">
 
-            <input type="text" id="username" placeholder="Enter Username" required>
+            <h3>Login</h3>
 
-            <input type="password" id="password" placeholder="Enter Password" minlength="8" required>
+            <input
+                type="text"
+                id="loginUsername"
+                placeholder="Enter Username"
+                required
+            >
 
-            <button type="submit">Register</button>
+            <input
+                type="password"
+                id="loginPassword"
+                placeholder="Enter Password"
+                required
+            >
+
+            <button type="submit">Login</button>
+
+            <p id="loginMessage"></p>
+
+            <p>
+                Don't have an account?
+                <a href="#" id="showRegister">Sign Up</a>
+            </p>
 
         </form>
 
-        <p id="message"></p>
+
+        <!-- REGISTER FORM -->
+
+        <form id="registerForm" class="hidden">
+
+            <h3>Sign Up</h3>
+
+            <input
+                type="text"
+                id="registerUsername"
+                placeholder="Create Username"
+                required
+            >
+
+            <input
+                type="password"
+                id="registerPassword"
+                placeholder="Create Password"
+                minlength="8"
+                required
+            >
+
+            <button type="submit">Create Account</button>
+
+            <p id="registerMessage"></p>
+
+            <p>
+                Already have an account?
+                <a href="#" id="showLogin">Login</a>
+            </p>
+
+        </form>
 
     </div>
 
     <script src="script.js"></script>
 
 </body>
-
 </html>
